@@ -1,5 +1,18 @@
 # test
 
-This repository's static site is in [`site/`](site/) and is deployed to GitHub Pages by [the Pages workflow](.github/workflows/pages.yml) whenever changes are pushed to `main`. You can also run the workflow manually from the Actions tab.
+A small Next.js app with a home page, an about page, and interactive client-side actions. It is statically exported and deployed to GitHub Pages when changes are pushed to `main`; the workflow can also be started manually.
 
-In the repository settings, enable GitHub Pages with **GitHub Actions** as the build and deployment source.
+## Run locally
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## GitHub Pages
+
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The workflow builds the static site into `out/` and deploys it.
+
+GitHub Pages only hosts static files, so server-rendered features, API routes, and Next.js Server Actions are not available. The home page's actions run in the browser.
